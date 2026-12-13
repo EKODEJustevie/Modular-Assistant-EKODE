@@ -1,0 +1,88 @@
+Étape 1 : Préparer votre script principal
+Assurez-vous que votre script principal (par exemple /home/ekode/Desktop/Actions/main_robot.py) commence par une ligne appelée Shebang. Elle indique au système quel interpréteur Python utiliser.
+
+Ouvrez votre script :
+
+Bash
+nano /home/ekode/Desktop/Actions/main_robot.py
+Et ajoutez tout en haut, à la première ligne :
+
+Python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+Ensuite, rendez ce fichier exécutable par le système :
+
+Bash
+chmod +x /home/ekode/Desktop/Actions/main_robot.py
+Étape 2 : Créer le service systemd
+Nous allons créer un fichier de configuration pour dire à l'OS de gérer votre robot comme un service système.
+
+Créez et ouvrez le fichier du service :
+
+Bash
+sudo nano /etc/systemd/system/robot.service
+Collez-y la configuration suivante :
+
+Ini, TOML
+[Unit]
+Description=Script Principal du Robot (Audio, Moteurs, Vision)
+# On attend que le système audio (ALSA/Pipewire) et le réseau soient démarrés
+After=sound.target multi-user.target
+
+[Service]
+Type=simple
+# L'utilisateur qui exécute le script (remplacez ekode par votre nom d'utilisateur si nécessaire)
+User=ekode
+# Le dossier de travail
+WorkingDirectory=/home/ekode/Desktop/Actions
+# La variable d'environnement pour votre clé API Gemini
+Environment="GEMINI_API_KEY=VOTRE_VRAIE_CLE_API_ICI"
+# La commande pour lancer le script
+ExecStart=/usr/bin/python3 /home/ekode/Desktop/Actions/main_robot.py
+# Redémarrer automatiquement le script s'il plante
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+(Attention : Pensez à remplacer VOTRE_VRAIE_CLE_API_ICI par votre clé Gemini pour que les modules de communication fonctionnent dès le démarrage).
+
+Sauvegardez et quittez (Ctrl+O, Entrée, Ctrl+X).
+
+Étape 3 : Activer et tester le service
+Il faut maintenant dire à votre Raspberry Pi de prendre en compte ce nouveau service et de l'activer pour les prochains démarrages.
+
+Rechargez le gestionnaire de services pour lire votre fichier :
+
+Bash
+sudo systemctl daemon-reload
+Activez le service pour qu'il se lance automatiquement à chaque démarrage :
+
+Bash
+sudo systemctl enable robot.service
+Démarrez-le immédiatement pour vérifier s'il fonctionne (sans attendre de redémarrer) :
+
+Bash
+sudo systemctl start robot.service
+Comment contrôler votre robot au quotidien ?
+Une fois que le service est actif, vous pouvez utiliser ces commandes dans votre terminal pour interagir avec lui :
+
+Vérifier si le robot tourne bien et voir les derniers print :
+
+Bash
+sudo systemctl status robot.service
+Arrêter temporairement le robot :
+
+Bash
+sudo systemctl stop robot.service
+Redémarrer le script (pratique après avoir modifié votre code) :
+
+Bash
+    sudo systemctl restart robot.service
+    ```
+*   **Voir les logs en direct (comme si vous étiez dans la console Python) :**
+    ```bash
+    sudo journalctl -u robot.service -f
+    ```
+
+Désormais, dès que vous brancherez l'alimentation sur les broches GPIO de votre Raspberry Pi 5, le système va s'initialiser en tâche de fond, charger les pilotes de votre micro INMP441, puis exécuter votre script. Votre robot s'initialisera et pourra dire *"Bonjour"* de manière totalement autonome, sans écran ni clavier !
