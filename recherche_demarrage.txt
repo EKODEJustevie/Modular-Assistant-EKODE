@@ -1,0 +1,582 @@
+    1  rpicam-hello
+    2  sudo apt update && sudoapt full upgrade
+    3  sudo apt udate && sudo apt full upgrade
+    4  sudo apt update && sudoapt full upgrade
+    5  sudo apt update
+    6  sudo apt update && sudoapt full-upgrade
+    7  sudo apt update 
+    8  sudo raspi-config
+    9  sudo apt update 
+   10  rpicam-hello
+   11  rpicam-hello t 0
+   12  rpicam-hello -t 100000
+   13  rpicam-hello -t 10
+   14  sudo apt update
+   15  sudo apt full-upgrade -y
+   16  sudo rpi-eeprom-update -a
+   17  sudo apt install hailo-all
+   18  sudo rebot
+   19  sudo reboot
+   20  hailortcli fw-control identify
+   21  sudo apt install hailofw hailort-pcie-driver hailort-apps-examples
+   22  rpicam-hello -t 100000
+   23  rpicam-hello -t 100000
+   24  ping -c google.com
+   25  ping -c 4 google.com
+   26  sudo aptinstall speedtest-cli
+   27  sudo apt install speedtest-cli
+   28  speedtest
+   29  sudo apt install speedtest-cli
+   30  speedtest
+   31  lspci
+   32  hailorcli fw-control identify
+   33  rpicam-hello -t 100000
+   34  sudo apt update && sudo apt upgrade -y
+   35  sudo apt install hailo-all
+   36  sudo apt install hailort
+   37  hailorcli fw-control identify
+   38  hailortcli fw-control identify
+   39  which hailortcli
+   40  sudo reboot
+   41  lspci
+   42  sudo power off
+   43  sudo poweroff
+   44  lspci
+   45  sudo apt install hailo-all
+   46  sudo poweroff
+   47  sudo raspi-config
+   48  sudo reboot
+   49  sudo apt install -y  hailo-all
+   50  lspci
+   51  hailortcli fw-control identify
+   52  sudo poweroff
+   53  sudo raspi-config
+   54  su
+   55  sudo raspi-config
+   56  sudo install python3-venv -y
+   57  sudo install python3-venv 
+   58  sudo apt install python3-venv -y
+   59  mkdir Juste_Projet_YOLO
+   60  cd Juste_Projet_YOLO
+   61  python3 -m venv yolo_env
+   62  yolo_env/bin/activate
+   63  cd ..
+   64  yolo_env/bin/activate
+   65  cd Juste_Projet_YOLO
+   66  yolo_env/bin/activate
+   67  source yolo_env/bin/activate
+   68  pip install --upgrade pip
+   69  pip install ultralytics
+   70  pip install opencv-python
+   71  nano detect.py
+   72  python detect.py
+   73  rpicam-hello
+   74  python detect.py
+   75  nano detected.py
+   76  libcamerify python detect.py
+   77  ls
+   78  detect.py
+   79  run detect.py
+   80  nano detect.py
+   81  libcamerify python detect.py
+   82  nano detect.py
+   83  libcamerify python detect.py
+   84  nano detect.py
+   85  libcamerify python detect.py
+   86  nano yolo_env/pyvenv.cfg
+   87  source yolo_env/bin/activate
+   88  nano detect.py
+   89  libcamerify python detect.py
+   90  python detect.py
+   91  nano detect.py
+   92  python detect.py
+   93  nano detect.py
+   94  python detect.py
+   95  nano detect.py
+   96  python detect.py
+   97  pip install ultralytics opencv-python
+   98  python detect.py
+   99  nano detect.py
+  100  python detect.py
+  101  nano detect.py
+  102  python detect.py
+  103  nano detect.py
+  104  python detect.py
+  105  nano detect.py
+  106  python detect.py
+  107  nano detect.py
+  108  python detect.py
+  109  nano detect.py
+  110  python detect.py
+  111  nano detect.py
+  112  python detect.py
+  113  yolo export model=yolov8n.pt format=onnx
+  114  ls
+  115  cd Juste_Projet_YOLO
+  116  yolo export model=yolov8n.pt format=onnx
+  117  source yolo_env/bin/activate
+  118  yolo export model=yolov8n.pt format=onnx
+  119  reboot
+  120  ls
+  121  cd juste_projet_yolo
+  122  cd Juste_Projet_Yolo
+  123  cd Juste_Projet_YOLO
+  124  yolo_env/bin/activate
+  125  source yolo_env/bin/activate
+  126  nano detect.py
+  127  python detect.py
+  128  cd Juste_Projet_YOLO
+  129  python detect.py
+  130  yolo_env/bin/activate
+  131  source yolo_env/bin/activate
+  132  python detect.py
+  133  sudo nano /boot/firmware/config.txt
+  134  reboot
+  135  arecord -l
+  136  sudo nano /boot/firmware/config.txt
+  137  reboot
+  138  arecord -l
+  139  sudo nano /boot/firmware/config.txt
+  140  rpicam -hello
+  141  rpicam-hello
+  142  reboot
+  143  rpicam-hello
+  144  ls
+  145  cd Juste_Projet_YOLO
+  146  python detect.py
+  147  ls
+  148  source yolo_env/bin/activate
+  149  python detect.py
+  150  arecord -l
+  151  sudo apt update
+  152  pip install piper-tts --break-system-packages
+  153  echo 'bonjour juste comment vas tu ?' | piper--model fr_FR-siwoux-medium --output_file test.wav
+  154  ls
+  155  mkdir ~/piper && cd ~/piper
+  156  wget https://github.com/rhasspy/piper/releases/download/v1.2.0/piper_linux_aarch64.tar.gz
+  157  wget https://github.com/rhasspy/piper/releases/download/v1.2.0/piper_arm64.tar.gz
+  158  tar -xf piper_arm64.tar.gz
+  159  ./piper/piper --help
+  160  mkdir -p ~/piper/models && cd ~/piper/models
+  161  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/gilles/low/fr_FR-gilles-low.onnx
+  162  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/gilles/low/fr_FR-gilles-low.onnx.json
+  163  cd ~/piper~
+  164  echo "Bonjour le monde, ceci est une synthèse vocale locale sur mon Raspberry Pi 5." | ./piper/piper --model models/fr_FR-gilles-low.onnx --output_file sortie.wav
+  165  ls
+  166  echo "Salut ! L'installation de Piper est réussie." | ./piper/piper --model models/fr_FR-gilles-low.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  167  echo "Salut ! L'installation de Piper est réussie." | ../../piper/piper --model fr_FR-gilles-low.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  168  cd
+  169  echo "Félicitations, Piper fonctionne parfaitement sur votre Raspberry Pi 5 !" | ~/piper/piper/piper --model ~/piper/models/fr_FR-gilles-low.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  170  cd ~/piper/models
+  171  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx
+  172  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json
+  173  cd
+  174  [200~echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ?" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  175  echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ?" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  176  echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ? Monsieur EKO!" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  177  echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ? Monsieur éko!" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  178  cd
+  179  pip install google-genai
+  180  sudo apt update && sudo apt install python3-full -y
+  181  python3 -m venv ~/ia_env
+  182  source ~/ia_env/bin/activate
+  183  pip install google-genai
+  184  nano assistant_ia.py
+  185  export GEMINI_API_KEY="AlzaSyAL5oV5rxMbYqaxGsYsx-I3N4PUdft7b8"
+  186  python assistant_ia.py
+  187  echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ? Monsieur éko!" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  188  echo "bonjour monsieur éko" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  189  echo "bonjour monsieur éko. n'oubliez pas. vous "etes d'abord un poison" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  190  echo "bonjour monsieur éko. n'oubliez pas. vous etes d'abord un poison" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  191  source yolo_env/bin/activate
+  192  cd Just_Projet_YOLO
+  193  ls
+  194  cd Juste_Projet_YOLO
+  195  source yolo_env/bin/activate
+  196  python detect.py
+  197  sudo apt update && sudo apt upgrade -y
+  198  sudo apt install code -y
+  199  code
+  200  ls
+  201  cd desktop
+  202  cd Desktop
+  203  ls
+  204  cd action
+  205  cd Action
+  206  cd Actions
+  207  ls
+  208  python Moteurs.py
+  209  sudo apt install python3-gpiozero python3-gpiod -y
+  210  sudo apt update
+  211  sudo apt install python3-gpiozero gpiod -y
+  212  cd Desktop
+  213  cd Actions
+  214  python3 Moteur.py
+  215  ls
+  216  python3 Moteurs.py
+  217  cd Desktop
+  218  cd Actions
+  219  python3 Moteurs.py
+  220  sudo apt install python3-opencv python3-numpy python3-libcamera -y
+  221  nano color.py
+  222  python3 color.py
+  223  cd Desktop
+  224  cd Juste_Pojet_YOLO
+  225  ls
+  226  cd Actions
+  227  ls
+  228  python3 color.py
+  229  python3  color.py
+  230  python3 color.py
+  231  cd
+  232  sudo nano /boot/firmware/config.txt
+  233  sudo reboot
+  234  /usr/bin/python /home/ekode/Desktop/Actions/Moteurs.py
+  235  pip install vosk pyaudio --break-system-packages
+  236  python3 /home/ekode/Desktop/Actions/voiceRecord.py
+  237  python3 /home/ekode/Desktop/Actions/wakeWord.py
+  238  python3 /home/ekode/Desktop/Actions/voiceRecord.py
+  239  alsamixer
+  240  python3 /home/ekode/Desktop/Actions/voiceRecord.py
+  241  sudo apt-get update
+  242  sudo apt-get install python3-pip python3-pyaudio portaudio19-dev python3-numpy wget unzip -y
+  243  sudo pip3 install vosk pyaudio numpy --break-system-packages
+  244  sudo usermod -aG audio $USER
+  245  sudo chmod 666 /dev/snd/*
+  246  # Création du dossier partagé et déplacement dedans
+  247  sudo mkdir -p /opt/vosk-model
+  248  cd /opt/vosk-model
+  249  # Téléchargement et extraction du modèle français léger
+  250  sudo wget https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip
+  251  sudo unzip vosk-model-small-fr-0.22.zip
+  252  # Renommer le dossier extrait en "model" pour simplifier le code Python
+  253  sudo mv vosk-model-small-fr-0.22 model
+  254  # Nettoyage du fichier zip inutile
+  255  sudo rm vosk-model-small-fr-0.22.zip
+  256  # Donner les droits de lecture à tout le monde
+  257  sudo chmod -R 755 /opt/vosk-model/model
+  258  arecord -l
+  259  sudo apt-get update
+  260  sudo apt-get install python3-pyaudio portaudio19-dev -y
+  261  pip install vosk pyaudio
+  262  wget https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip
+  263  unzip vosk-model-small-fr-0.22.zip
+  264  mv vosk-model-small-fr-0.22 model
+  265  code
+  266  cd Desktop/Juste_Projet_YOLO/Actions
+  267  cd Desktop
+  268  ls
+  269  cd Actions
+  270  ls
+  271  python3 voiceRecord.py
+  272  python3 -m venv env
+  273  source env/bin/activate
+  274  pip install vosk pyaudio
+  275  arecord -D hw:0,0 -c 1 -r 16000 -f S16_LE -d 5 test.wav
+  276  python3 voiceRecord.py
+  277  python3 /home/ekode/Desktop/Actions/voiceRecord.py
+  278  pip install numpy
+  279  python3 /home/ekode/Desktop/Actions/voiceRecord.py
+  280  sudo pip3 install google-genai websockets --break-system-packages
+  281  cd
+  282  sudo pip3 install google-genai pydantic --break-system-packages
+  283  pip install pvporcupine pvrecorder
+  284  pip install numpy --break-system-packages
+  285  rpicam-hello
+  286  reboot
+  287  rpicam-hello
+  288  reboot
+  289  rpicam-hello
+  290  cd Desktop
+  291  cd Actions
+  292  ls
+  293  cd
+  294  ld
+  295  ls
+  296  python3 color.py
+  297  code
+  298  pip install google-genai speechrecognition gTTS pygame pyaudio
+  299  cd Desktop/Actions
+  300  python3 Discussion.py
+  301  ls
+  302  # 1. Allez dans le dossier de votre projet
+  303  cd /home/ekode/Desktop/Actions/
+  304  # 2. Activez l'environnement virtuel
+  305  source env/bin/activate
+  306  # (Optionnel) Forcez la réinstallation dans cet environnement pour être sûr
+  307  pip install speechrecognition pyaudio
+  308  # 3. Lancez votre script
+  309  python Discussion.py
+  310  sudo apt update
+  311  sudo apt install python3-speechrecognition python3-pyaudio -y
+  312  python Discussion.py
+  313  ls
+  314  python3 color.py
+  315  source cv2/bin/activate
+  316  python3 color.py
+  317  pip install opencv-python
+  318  python3 color.py
+  319  pip install picamera2
+  320  rpicam-hello
+  321  # 1. On désactive l'environnement actuel
+  322  deactivate
+  323  # 2. On le recrée en lui donnant accès aux paquets du système (comme picamera2)
+  324  python3 -m venv --system-site-packages env
+  325  # 3. On le réactive
+  326  source env/bin/activate
+  327  # 4. On réinstalle rapidement ce qui te manquait dedans
+  328  pip install google-genai opencv-python gTTS speechrecognition pygame pyaudio
+  329  python3 color.py
+  330  *
+  331  ls
+  332  python3 voiceRecord.py
+  333  l
+  334  python3 voiceRecord.py
+  335  ls
+  336  .py
+  337  cd
+  338  cd Desktop/Actions
+  339  ls
+  340  python3 PIDColor.py
+  341  echo "Bonjour ! Je suis votre nouvelle voix féminine sur le Raspberry Pi 5. Qu'en pensez-vous ?" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  342  echo "bonjour monsieur éko. n'oubliez pas. vous etes d'abord un poison" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  343  ls
+  344  cd
+  345  ls
+  346  cd Juste_Projet_YOLO
+  347  ls
+  348  python3 detect.py
+  349  yolo_env/bin/activate
+  350  echo "bonjour monsieur éko. n'oubliez pas. vous "etes d'abord un poison" | ~/piper/piper/piper --model ~/piper/models/fr_FR-siwis-medium.onnx --output-raw | aplay -r 22050 -f S16_LE -t raw
+  351  cd
+  352  ls
+  353  cd Desktop
+  354  ls
+  355  cd Actions
+  356  ls
+  357  python3 PIDColor.py
+  358  python3 YOLOClassesObJect.py
+  359  python3 YoloTrackingObject.py
+  360  cd
+  361  ls
+  362  python3 assistant_ia.py 
+  363  python3 color.py
+  364  cd Desktop
+  365  cd Actions
+  366  ls
+  367  python3 wakeword.py
+  368  python3 wakeWord.py
+  369  dpkg -l > paquets_systeme.txt && pip list > paquets_python.txt 2>/dev/null || pipx list > paquets_python.txt 2>/dev/null
+  370  mkdir -p ~/piper_voices
+  371  cd ~/piper_voices
+  372  wget https://github.com/rhasspy/piper/releases/download/v1.0.0/fr_FR-upmc-medium.onnx
+  373  wget https://github.com/rhasspy/piper/releases/download/v1.0.0/fr_FR-upmc-medium.onnx.json
+  374  cd ~/piper_voices
+  375  # Téléchargement du modèle de voix (.onnx)
+  376  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx
+  377  # Téléchargement de la configuration (.json)
+  378  wget https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx.json
+  379  code
+  380  ls
+  381  cd
+  382  python3 TTS.py
+  383  ls
+  384  desktop
+  385  cd Desktop
+  386  python3 TTS.py
+  387  ls
+  388  python3 tts.py
+  389  wpctl status
+  390  python3 tts.py
+  391  wpctl status
+  392  python3 tts.py
+  393  cd Desktop
+  394  python3 tts.py
+  395  cd
+  396  mkdir -p ~/vosk_models
+  397  cd ~/vosk_models
+  398  # Téléchargement du modèle français
+  399  wget https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip
+  400  # Décompression du fichier
+  401  unzip vosk-model-small-fr-0.22.zip
+  402  arecord -l
+  403  pw-remux --channels=2 --rate=48000 python3 main.py
+  404  cd desktop/Actions
+  405  cd Desktop/Actions
+  406  python3 WakeWord.py
+  407  ls
+  408  python3 wakeWord.py
+  409  python3 voiceRecord.py
+  410  cd ..
+  411  python3 stt.py
+  412  python3 keyWord.py
+  413  python3 stt.py
+  414  python3 keyWord.py
+  415  python3 main.py
+  416  python3 stt.py
+  417  python3 main.py
+  418  pw-remux --channels=2 --rate=48000 python3 main.py
+  419  python3 main.py
+  420  pw-remux --channels=2 --rate=48000 python3 main.py
+  421  python3 main.py
+  422  reboot 
+  423  cd Desktop
+  424  main.py
+  425  python3 main.py
+  426  code
+  427  python3 main.py
+  428  reboot
+  429  cd Desktop
+  430  python3 main.py
+  431  code
+  432  python3 main.py
+  433  python3 tTS.py
+  434  python3 main.py
+  435  cd Desktop
+  436  python3 ollama.py
+  437  python3 IAdeDialogue.py
+  438  free -h
+  439  curl -fsSL https://ollama.com/install.sh | sh
+  440  ollama run llama3.2
+  441  pip3 install ollama
+  442  pip3 install ollama --break-system-packages
+  443  sudo nano /boot/firmware/config.txt
+  444  sudo reboot
+  445  cd Desktop
+  446  python3 IAdeDialogue.py
+  447  code
+  448  cd
+  449  sudo nano /etc/systemd/system/assistant.service
+  450  sudo systemctl daemon-reload
+  451  sudo systemctl enable assistant.service
+  452  sudo systemctl start assistant.service
+  453  sudo systemctl status assistant.service
+  454  journalctl -u assistant.service -f
+  455  sudo nano /etc/systemd/system/assistant.service
+  456  sudo systemctl daemon-reload
+  457  sudo systemctl restart assistant.service
+  458  journalctl -u assistant.service -f
+  459  sudo nano /etc/systemd/system/assistant.service
+  460  journalctl -u assistant.service -f
+  461  reboot
+  462  ollama run llama3.2:1b
+  463  cd Desktop
+  464  python3 IA.py
+  465  cd Desktop
+  466  python3 IA.py
+  467  python3 sTT.py
+  468  python3 IA.py
+  469  code
+  470  python3 IA.py
+  471  python3 keyWord.py
+  472  python3 IA.py
+  473  ls
+  474  python3 sTT.py
+  475  chmod +x /home/ekode/Desktop/IA.py
+  476  sudo nano /etc/rc.local
+  477  sudo systemctl enable rc-local
+  478  sudo systemctl start rc-local
+  479  sudo systemctl enable rc-local
+  480  sudo systemctl start rc-local
+  481  sudo chmod +x /etc/rc.local
+  482  cd Desktop 
+  483  python3 IA.py
+  484  ls
+  485  python3 sTT.py
+  486  lscode
+  487  code
+  488  reboot
+  489  sudo nano /etc/asound.conf
+  490  pip3 install sounddevice queue-python
+  491  pip3 install faster-whisper sounddevice numpy
+  492  pip3 install faster-whisper sounddevice numpy --break-system-packages
+  493  arecord -l
+  494  arecord -D hw:0,0 -d 2 -r 48000 -c 2 -f S32_LE /dev/null
+  495  sudo lsof /dev/snd/*
+  496  sudo kill -9 1234
+  497  sudo pkill -f python
+  498  arecord -D hw:0,0 -d 2 -r 48000 -c 2 -f S32_LE /dev/null
+  499  sudo kill -9 1595
+  500  systemctl --user stop wireplumber
+  501  arecord -D hw:0,0 -d 2 -r 48000 -c 2 -f S32_LE /dev/null
+  502  systemctl --user start pipewire
+  503  systemctl --user start wireplumber
+  504  pgrep -fl python
+  505  ps aux | grep python
+  506  htop
+  507  cd Desktop
+  508  python3 sTT.py
+  509  code
+  510  python3 sTT.py
+  511  ls
+  512  python3 moteur.py
+  513  python3 sTT.py
+  514  cd Desktop
+  515  python3 sTT.py
+  516  python3 IA.py
+  517  reboot
+  518  rpicam-hello
+  519  reboot
+  520  cd desktop
+  521  cd Desktop
+  522  python3 tTS.py
+  523  code
+  524  python3 sTT.py
+  525  code
+  526  rpicam-hello
+  527  ls
+  528  color.py
+  529  python3 color.py
+  530  ls
+  531  cd Juste_Projet_YOLO
+  532  ls
+  533  python3 detect.py
+  534  cd
+  535  cd Desktop
+  536  ls
+  537  python3 color.py
+  538  python3 detect.py
+  539  pip install ultralytics --break-system-packages
+  540  # 1. Supprime le cache de téléchargement de pip (qui stocke les fichiers .whl lourds)
+  541  pip cache purge
+  542  # 2. Nettoye les paquets système obsolètes et le cache apt
+  543  sudo apt autoremove -y
+  544  sudo apt clean
+  545  df -h /
+  546  # 1. Installe la version de PyTorch "CPU uniquement" (beaucoup plus légère)
+  547  pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu --break-system-packages
+  548  # 2. Installe enfin Ultralytics (qui verra que torch est déjà là et n'installera pas les trucs Nvidia)
+  549  pip install ultralytics --break-system-packages
+  550  df -h /
+  551  python3 detect.py
+  552  rm -rf /home/ekode/Juste_Projet_YOLO
+  553  df -h /
+  554  python3 CpteP.py
+  555  cd Desktop
+  556  python3 CpteP.py
+  557  python3 color.py
+  558  cd Desktop
+  559  python3 CpteP.py
+  560  cd Desktop
+  561  python3 Association.py.py
+  562  python3 Association.py
+  563  python3 IA.py
+  564  sudo systemctl stop mon_ia.service
+  565  sudo systemctl disable mon_ia.service
+  566  sudo systemctl stop mon_ia.service
+  567  sudo systemctl disable mon_ia.service
+  568  sudo nano /etc/rc.local
+  569  sudo killall -9 python3
+  570  cd Desktop
+  571  cd
+  572  sudo lsof /dev/video0
+  573  cd Desktop
+  574  python3 IA.py
+  575  sudo lsof /dev/video0
+  576  sudo killall -9 python3
+  577  python3 IA.py
+  578  sudo killall -9 python3
+  579  python3 IA.py
+  580  python3 stt.pycd
+  581  cd
+  582  history > ~/Desktop/recherche_demarrage.txt
